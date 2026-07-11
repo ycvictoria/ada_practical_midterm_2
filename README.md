@@ -67,13 +67,23 @@ Un árbol vacío se considera BST válido.
 
 ### Formato de entrada
 
-Casos separados por una línea en blanco. Cada caso es una línea con los nodos en **orden por niveles** (level-order), separados por espacios. Usar `-1` para hijos nulos.
+Casos separados por una línea en blanco. Cada caso es **una sola línea** con los nodos en **orden por niveles** (level-order), separados por espacios. Usar `-1` para hijos nulos.
 
-Ejemplo:
+Ejemplos incluidos en `input_binary_search_tree.txt`:
 
 ```
-3 2 4 1 -1 -1 5
+4 2 6 1 3 5 7
+
+3 2 5 1 4
+
+10 5 20 -1 -1 9 25
 ```
+
+| Caso | Árbol | Resultado |
+|------|--------|-----------|
+| 1 | `4` con hijos `2,6` y nietos `1,3,5,7` | `True` (BST válido) |
+| 2 | `3` con `2,5` y `1,4` a la izquierda | `False` (`4` está a la izquierda de `3`) |
+| 3 | `10` con derecha `20` y nieto `9` | `False` (`9` está a la derecha de `10`) |
 
 ### Ejecución
 

@@ -95,4 +95,4 @@ if __name__ == '__main__':
             f_out.write(f"--- CASO DE PRUEBA {idx + 1} ---\n")
             f_out.write(f"Es un BST valido: {es_bst}\n\n")
 
-    print("Proceso terminado con exito. Revisa el archivo 'salida.txt'.")
+    print("Proceso terminado con exito. Revisa el archivo 'output_binary_search_tree.txt'.")

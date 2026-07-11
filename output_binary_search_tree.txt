@@ -1,0 +1,9 @@
+--- CASO DE PRUEBA 1 ---
+Es un BST valido: True
+
+--- CASO DE PRUEBA 2 ---
+Es un BST valido: False
+
+--- CASO DE PRUEBA 3 ---
+Es un BST valido: False
+
